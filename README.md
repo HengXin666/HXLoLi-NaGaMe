@@ -1,4 +1,15 @@
-# HXLoLi-NaGaMe 🔐
+<p align="center">
+  <img src="docs/assets/banner.svg" alt="HXLoLi-NaGaMe" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Chrome-%E6%94%AF%E6%8C%81-4285f4?style=flat-square&logo=googlechrome&logoColor=white">
+  <img src="https://img.shields.io/badge/Firefox-%E6%94%AF%E6%8C%81-ff7139?style=flat-square&logo=firefoxbrowser&logoColor=white">
+  <img src="https://img.shields.io/badge/%E5%8A%A0%E5%AF%86-RSA--OAEP_%2B_AES--256--GCM-bc8cff?style=flat-square">
+  <img src="https://img.shields.io/badge/%E6%8E%88%E6%9D%83-GitHub_Device_Flow-24292f?style=flat-square&logo=github&logoColor=white">
+</p>
+
+---
 
 > **NaGaMe (眺め)** = 凝望 — 只有「凝望者」才能看到隐藏的内容
 
